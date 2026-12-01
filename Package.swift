@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXTwitterWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXTwitterWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXTwitter",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXTwitter-5.0.0.xcframework.zip",
-			checksum: "706226c6e38807c350524e8bc073c0eea1de871c40546a51d2c955fa3e2638f3"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXTwitter-5.0.4.xcframework.zip",
+			checksum: "a6ab372b7d1d6c5f3fa04472aede4c2b7ec3698bcbf0f8cfae9b5c2dda632b7d"
 		)
 	]
 )
